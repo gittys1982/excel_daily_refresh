@@ -1,5 +1,5 @@
 # excel_daily_refresh
-This can be implemented using Windows Task Scheduler for daily report updates, featuring a built-in search for new files.
+# This can be implemented using Windows Task Scheduler for daily report updates, featuring a built-in search for new files.
 import os
 import sys
 import logging
