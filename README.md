@@ -19,11 +19,15 @@ An enterprise-grade automation toolkit developed to optimize corporate data pipe
 * **Key Features:**
   * **Low-Level XML Parsing:** Decompiles standard workbooks using `zipfile` libraries to inject server connectivity properties directly into configuration elements without launching GUI software.
   * **Bulk Connection Re-mapping:** Mass replaces outdated OLAP connection strings, decommissioned internal IP addresses, and legacy metadata tags.
-  * **Driver Upgrades & Asset Decoupling:** Upgrades driver configurations (e.g., migrating `MSOLAP.5` to `MSOLAP.8`) and strips brittle absolute path dependencies (`odcFile`), preserving broken cross-channel network reporting structures.
 
----
+### 3. Automated SKU Registry Form Generator (`sku_form_generator.vba`)
+* **Core Function:** Generates clean, hardcoded monthly reporting templates out of live internal enterprise sheets, eliminating background data query dependencies.
+* **Key Features:**
+  * **Dynamic Naming & Versioning:** Automatically computes historical reporting intervals and interacts with host `FileSystemObject` engines to handle clean incremental versioning (`v1`, `v2`, `v3`).
+  * **Layout Stabilization:** Programmatically transfers structural boundaries (column widths, conditional formatting, values) into sandboxed data packages.
 
-## Technical Architecture & Tools
-* **Development Environment:** Python 3.x
-* **Core Libraries:** `os`, `sys`, `zipfile`, `shutil`, `re`, `logging`, `datetime`, `win32com.client`
-* **Target Infrastructures:** Microsoft Excel Data Models, Power Query Pipelines, SQL Server Analysis Services (SSAS) OLAP / Tabular Cubes.
+### 4. Direct SMTP CDO Report Dispatcher (`automated_email_sender.vba`)
+* **Core Function:** Implements a headless email transfer protocol to sweep data repositories and route newly modified ingestion sheets directly to external partners.
+* **Key Features:**
+  * **Algorithmic File Matching:** Uses dynamic directory loops to locate and validate the most contemporary file package within shared networks.
+  * **MIME Overriding:** Bypasses Outlook local security layer bottlenecks by constructing direct CDO transport configurations over encrypted SSL/SMTP endpoints.
